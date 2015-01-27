@@ -1,12 +1,5 @@
-### Welcome to the corosync wiki
+### Welcome to the Corosafe wiki!
 
-* [Releases](https://github.com/corosync/corosync/wiki/Releases)
-* [Developers](https://github.com/corosync/corosync/wiki/Developers)
-* [Support](https://github.com/corosync/corosync/wiki/Support)
-* [FAQ](https://github.com/corosync/corosync/wiki/FAQ)
+Corosafe tries to implement safe-delivery level mainly in totemsrp layer for corosync based on the paper of totem protocol. Although there is not any upper layer needs safe-delivery garrentee currently, I think, it is important to write code with matches paper well than Corosync. So Corosafe is just my personal hobby.
 
-### Quick links
-* View our [2012 Community Derived Roadmap](http://build.clusterlabs.org/corosync/presentations/corosync-roadmap-2012.pdf)
-
-***
-[Archived](https://github.com/corosync/corosync/wiki/Archive) content (only for reference, it's really outdated and most things don't apply)
+For enlarge Corosafe value, in the first phase, it aims to be able to replace Corosync (thus it passes Corosync test system "csts"), and change all messages of Corosync from agreed-delivery garrentee to safe-delivery garrentee. But maybe in the second phase, frag/bundle layer(in totempg) and SYNC layer will be removed. 
